@@ -15,6 +15,22 @@ Draws the commit graph of any git repository in the terminal: a local one, or on
 
 `●` is a commit and `○` a merge. A line that crosses another without joining it leaves that line whole: `├─│─╮`.
 
+## Install
+
+On x86_64 Linux, this installs the latest release to `~/.local/bin/repo-graph`:
+
+```sh
+curl -fsSL https://github.com/shpeckman/repo-graph/releases/latest/download/install.sh | sh
+```
+
+To update, run it with `--force`, which replaces the installed version:
+
+```sh
+curl -fsSL https://github.com/shpeckman/repo-graph/releases/latest/download/install.sh | sh -s -- --force
+```
+
+It needs the `git` program at run time.
+
 ## Build
 
 ```sh
@@ -22,7 +38,7 @@ shards build --release
 bin/repo-graph crystal-lang/crystal
 ```
 
-It needs the `git` program at run time and no other shards. Only Linux has been tested.
+It needs no other shards. Only Linux has been tested. `packager build` makes the release archives, with a program that runs on any distribution with glibc 2.17 or newer.
 
 ## Use
 
