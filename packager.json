@@ -1,9 +1,24 @@
 {
   "name": "repo-graph",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Commit graph of any git repository, local or remote, in the terminal",
   "license": "MIT",
-  "formats": ["tar.gz", "zip"],
-  "files": ["shard.yml", "README.md", "LICENSE", "src/**", "spec/**"],
-  "excludes": []
+  "repository": "shpeckman/repo-graph",
+  "formats": ["tar.gz", "zip", "run"],
+  "platforms": ["x86_64"],
+  "files": ["bin/repo-graph"],
+  "entrypoint": "bin/repo-graph",
+  "dependencies": {
+    "bundle": true,
+    "files": [
+      { "source": "README.md", "destination": "share/doc/repo-graph/README.md" },
+      { "source": "LICENSE", "destination": "share/doc/repo-graph/LICENSE" },
+      { "source": "static/licenses/LICENSE_GC", "destination": "share/doc/repo-graph/licenses/LICENSE_GC" },
+      { "source": "static/licenses/LICENSE_PCRE2", "destination": "share/doc/repo-graph/licenses/LICENSE_PCRE2" }
+    ]
+  },
+  "installer": { "prefix": "/usr/local" },
+  "actions": {
+    "pre-packaging": [["sh", "scripts/build-program.sh"]]
+  }
 }
