@@ -1,0 +1,6 @@
+/.shards/
+/bin/
+/dist/
+/docs/
+/lib/
+*.dwarf

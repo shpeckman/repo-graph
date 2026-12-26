@@ -1,0 +1,10 @@
+name: repo-graph
+version: 0.1.0
+description: Commit graph of any git repository, local or remote, in the terminal
+license: MIT
+
+crystal: ">= 1.22.3"
+
+targets:
+  repo-graph:
+    main: src/cli.cr

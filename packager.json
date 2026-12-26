@@ -1,0 +1,9 @@
+{
+  "name": "repo-graph",
+  "version": "0.1.0",
+  "description": "Commit graph of any git repository, local or remote, in the terminal",
+  "license": "MIT",
+  "formats": ["tar.gz", "zip"],
+  "files": ["shard.yml", "README.md", "LICENSE", "src/**", "spec/**"],
+  "excludes": []
+}
